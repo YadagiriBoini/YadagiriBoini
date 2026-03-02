@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋 I'm Yadagiri
 
-<!--
-**YadagiriBoini/YadagiriBoini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AIML Student  
+💻 Passionate about AI, Computer Vision & Backend Development  
+🚀 On a journey to become a top Software Engineer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Currently Learning
+
+- Data Structures & Algorithms 
+- Computer Vision with OpenCV & MediaPipe
+- Full Stack Development
+- System Design Basics
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+- Python
+- JavaScript
+- SQL
+
+**Technologies**
+- OpenCV
+- MediaPipe
+- Git & GitHub
+- Node.js
+- HTML / CSS
+
+**Concepts**
+- Data Structures & Algorithms
+- OOP
+- Problem Solving
+- Backend Basics
